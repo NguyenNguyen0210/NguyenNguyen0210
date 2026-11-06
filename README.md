@@ -15,7 +15,7 @@
 ## 👨‍💻 About Me
 
 * 🎓 Third-year Information Technology student at **Ho Chi Minh City University of Technology and Engineering (HCMUTE)**
-* 📊 Current GPA: **3.39 / 4.00**
+* 📊 Current GPA: **3.40 / 4.00**
 * 💻 Aspiring **Software Engineer** with a strong focus on backend development and the .NET ecosystem
 * 🧩 Interested in maintainable software, clean code, architecture, testing, and API design
 
