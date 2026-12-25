@@ -1,78 +1,31 @@
-<h1 align="center">👋 Hi, I'm Nguyễn Nguyên</h1>
+<p><img src="./assets/coast.webp" width="100%" alt="Nguyễn Nguyên — Full-stack developer"></p>
 
-<p align="center">
-  <strong>Software Engineer | Backend-focused | .NET</strong>
+I’m **Nguyên**, a Software Engineering student at **HCMUTE** (GPA 3.40/4.00). I use **ASP.NET Core** and **React** to build web apps, with a focus on payments and real-time chat.
+
+<p>
+  <a href="https://www.linkedin.com/in/dawnjudas"><img src="./assets/linkedin.svg" height="28" alt="LinkedIn"></a>
+  <a href="mailto:nguyennguyen021006@gmail.com"><img src="./assets/email.svg" height="28" alt="Email me"></a>
+  <a href="https://github.com/NguyenNguyen0210?tab=repositories"><img src="./assets/repos.svg" height="28" alt="All repositories"></a>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/dawnjudas">LinkedIn</a> •
-  <a href="mailto:nguyennguyen021006@gmail.com">Email</a> •
-  <a href="https://github.com/NguyenNguyen0210">GitHub</a>
-</p>
+## Selected projects
 
----
+### <img src="./assets/tutoring.svg" width="32" align="middle" alt=""> &nbsp;[TutorHub](https://github.com/NguyenNguyen0210/TutorHub)
 
-## 👨‍💻 About Me
+I built a tutoring marketplace where students buy lesson packages and tutors get paid per session. My [integration tests](https://github.com/NguyenNguyen0210/TutorHub/blob/main/backend/tests/TutorHub.Api.IntegrationTests/Features/Wallets/TopUpConcurrencyTests.cs) verify that duplicate payment confirmations credit a student’s wallet only once.
 
-* 🎓 Third-year Information Technology student at **Ho Chi Minh City University of Technology and Engineering (HCMUTE)**
-* 📊 Current GPA: **3.40 / 4.00**
-* 💻 Aspiring **Software Engineer** with a strong focus on backend development and the .NET ecosystem
-* 🧩 Interested in maintainable software, clean code, architecture, testing, and API design
+### <img src="./assets/retail.svg" width="32" align="middle" alt=""> &nbsp;[RetailPilot AI](https://github.com/nguyenvy17042000/RETAILPILOT-AI)
 
+Our team won **2nd place at AI in Economics 2026** with a tool that helps grocers decide what to restock. I added [custom date ranges](https://github.com/nguyenvy17042000/RETAILPILOT-AI/commit/e3a9bf3f50844fd30f2a22f81fd5adbaa4fcf307) so shop owners can plan orders for any period from 1 to 90 days.
 
----
+### <img src="./assets/delivery.svg" width="32" align="middle" alt=""> &nbsp;[UTEExpress](https://github.com/NguyenNguyen0210/UTEExpress)
 
-## 🛠️ Tech Stack
+I led a team of four to build a parcel tracking system with Spring Boot. I implemented authentication and the [admin dashboard](https://github.com/NguyenNguyen0210/UTEExpress/blob/main/src/main/java/com/uteexpress/service/DashboardService.java) for comparing shipment volumes and revenue across delivery hubs.
 
-### Languages
+## Tech stack
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square\&logo=csharp\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=postgresql\&logoColor=white)
+**Backend** &nbsp; `C#` `ASP.NET Core` `EF Core` `SignalR` `xUnit`
 
-### Backend
+**Frontend** &nbsp; `React` `TypeScript` `TanStack Query` `Vite`
 
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square\&logo=dotnet\&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square\&logo=dotnet\&logoColor=white)
-![EF Core](https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=flat-square\&logo=dotnet\&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-005571?style=flat-square)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square\&logo=jsonwebtokens\&logoColor=white)
-![MediatR](https://img.shields.io/badge/MediatR-512BD4?style=flat-square)
-![FluentValidation](https://img.shields.io/badge/FluentValidation-6B7280?style=flat-square)
-
-### Architecture & Design
-
-![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-374151?style=flat-square)
-![CQRS](https://img.shields.io/badge/CQRS-374151?style=flat-square)
-![Vertical Slice](https://img.shields.io/badge/Vertical%20Slice-374151?style=flat-square)
-![Design Patterns](https://img.shields.io/badge/Design%20Patterns-374151?style=flat-square)
-![Repository Pattern](https://img.shields.io/badge/Repository%20Pattern-374151?style=flat-square)
-
-### Database
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square\&logo=microsoftsqlserver\&logoColor=white)
-
-### Testing
-
-![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat-square)
-![Moq](https://img.shields.io/badge/Moq-6B7280?style=flat-square)
-![FluentAssertions](https://img.shields.io/badge/FluentAssertions-6B7280?style=flat-square)
-
-### DevOps & Tools
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)
-![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square\&logo=docker\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square\&logo=nginx\&logoColor=white)
-
-### Frontend
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square\&logo=vite\&logoColor=white)
-![Zustand](https://img.shields.io/badge/Zustand-433E38?style=flat-square)
-![TanStack Query](https://img.shields.io/badge/TanStack%20Query-FF4154?style=flat-square\&logo=reactquery\&logoColor=white)
-![Ant Design](https://img.shields.io/badge/Ant%20Design-0170FE?style=flat-square\&logo=antdesign\&logoColor=white)
-
----
-
+**Data & tools** &nbsp; `PostgreSQL` `Redis` `Docker` `GitHub Actions`
