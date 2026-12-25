@@ -4,30 +4,48 @@
 <rect width="400" height="230" rx="16" fill="url(#sea)"/>
 <text x="22" y="33" font-size="19" fill="#f5f9ff" text-anchor="start" font-weight="700">GitHub Stats</text>
 <text x="378" y="32" font-size="12" fill="#bfd1e4" text-anchor="end" font-weight="400">Dec 2026</text>
-<text x="22" y="72" font-size="26" fill="#77ecdc" text-anchor="start" font-weight="700">20</text>
-<text x="22" y="91" font-size="13" fill="#bfd1e4" text-anchor="start" font-weight="400">Public repos</text>
-<text x="148" y="72" font-size="26" fill="#77ecdc" text-anchor="start" font-weight="700">125</text>
-<text x="148" y="91" font-size="13" fill="#bfd1e4" text-anchor="start" font-weight="400">PRs opened</text>
-<text x="274" y="72" font-size="26" fill="#77ecdc" text-anchor="start" font-weight="700">121</text>
-<text x="274" y="91" font-size="13" fill="#bfd1e4" text-anchor="start" font-weight="400">PRs merged</text>
-<path d="M22 106H378" stroke="#33516b"/>
-<text x="22" y="127" font-size="13" fill="#f5f9ff" text-anchor="start" font-weight="400">Pull requests opened per month</text>
-<rect x="32" y="191" width="34" height="3" rx="3" fill="#77ecdc"/>
-<text x="49" y="185" font-size="12" fill="#f5f9ff" text-anchor="middle" font-weight="600">1</text>
+<text x="22" y="69" font-size="24" fill="#77ecdc" text-anchor="start" font-weight="700">20</text>
+<text x="22" y="87" font-size="12" fill="#bfd1e4" text-anchor="start" font-weight="400">Public repos</text>
+<text x="110" y="69" font-size="24" fill="#77ecdc" text-anchor="start" font-weight="700">1,685</text>
+<text x="110" y="87" font-size="12" fill="#bfd1e4" text-anchor="start" font-weight="400">Public commits</text>
+<text x="214" y="69" font-size="24" fill="#77ecdc" text-anchor="start" font-weight="700">125</text>
+<text x="214" y="87" font-size="12" fill="#bfd1e4" text-anchor="start" font-weight="400">PRs opened</text>
+<text x="302" y="69" font-size="24" fill="#77ecdc" text-anchor="start" font-weight="700">121</text>
+<text x="302" y="87" font-size="12" fill="#bfd1e4" text-anchor="start" font-weight="400">PRs merged</text>
+<path d="M22 100H378" stroke="#33516b"/>
+<text x="22" y="121" font-size="13" fill="#f5f9ff" text-anchor="start" font-weight="600">Monthly activity</text>
+<circle cx="200" cy="116.5" r="4" fill="#77ecdc"/>
+<text x="210" y="121" font-size="12" fill="#f5f9ff" text-anchor="start" font-weight="400">Commits</text>
+<circle cx="287" cy="116.5" r="4" fill="#ffb47d"/>
+<text x="297" y="121" font-size="12" fill="#f5f9ff" text-anchor="start" font-weight="400">PRs opened</text>
+<rect x="26" y="195" width="20" height="0" rx="3" fill="#77ecdc"/>
+<text x="36" y="189" font-size="11" fill="#77ecdc" text-anchor="middle" font-weight="600">0</text>
+<rect x="52" y="194" width="20" height="1" rx="3" fill="#ffb47d"/>
+<text x="62" y="188" font-size="11" fill="#ffb47d" text-anchor="middle" font-weight="600">1</text>
 <text x="49" y="214" font-size="12" fill="#bfd1e4" text-anchor="middle" font-weight="400">Jul</text>
-<rect x="92" y="162" width="34" height="32" rx="3" fill="#77ecdc"/>
-<text x="109" y="156" font-size="12" fill="#f5f9ff" text-anchor="middle" font-weight="600">33</text>
+<rect x="86" y="188" width="20" height="7" rx="3" fill="#77ecdc"/>
+<text x="96" y="182" font-size="11" fill="#77ecdc" text-anchor="middle" font-weight="600">104</text>
+<rect x="112" y="193" width="20" height="2" rx="3" fill="#ffb47d"/>
+<text x="122" y="187" font-size="11" fill="#ffb47d" text-anchor="middle" font-weight="600">33</text>
 <text x="109" y="214" font-size="12" fill="#bfd1e4" text-anchor="middle" font-weight="400">Aug</text>
-<rect x="152" y="177" width="34" height="17" rx="3" fill="#77ecdc"/>
-<text x="169" y="171" font-size="12" fill="#f5f9ff" text-anchor="middle" font-weight="600">18</text>
+<rect x="146" y="167" width="20" height="28" rx="3" fill="#77ecdc"/>
+<text x="156" y="161" font-size="11" fill="#77ecdc" text-anchor="middle" font-weight="600">399</text>
+<rect x="172" y="194" width="20" height="1" rx="3" fill="#ffb47d"/>
+<text x="182" y="188" font-size="11" fill="#ffb47d" text-anchor="middle" font-weight="600">18</text>
 <text x="169" y="214" font-size="12" fill="#bfd1e4" text-anchor="middle" font-weight="400">Sep</text>
-<rect x="212" y="184" width="34" height="10" rx="3" fill="#77ecdc"/>
-<text x="229" y="178" font-size="12" fill="#f5f9ff" text-anchor="middle" font-weight="600">10</text>
+<rect x="206" y="143" width="20" height="52" rx="3" fill="#77ecdc"/>
+<text x="216" y="137" font-size="11" fill="#77ecdc" text-anchor="middle" font-weight="600">730</text>
+<rect x="232" y="194" width="20" height="1" rx="3" fill="#ffb47d"/>
+<text x="242" y="188" font-size="11" fill="#ffb47d" text-anchor="middle" font-weight="600">10</text>
 <text x="229" y="214" font-size="12" fill="#bfd1e4" text-anchor="middle" font-weight="400">Oct</text>
-<rect x="272" y="147" width="34" height="47" rx="3" fill="#77ecdc"/>
-<text x="289" y="141" font-size="12" fill="#f5f9ff" text-anchor="middle" font-weight="600">49</text>
+<rect x="266" y="174" width="20" height="21" rx="3" fill="#77ecdc"/>
+<text x="276" y="168" font-size="11" fill="#77ecdc" text-anchor="middle" font-weight="600">298</text>
+<rect x="292" y="192" width="20" height="3" rx="3" fill="#ffb47d"/>
+<text x="302" y="186" font-size="11" fill="#ffb47d" text-anchor="middle" font-weight="600">49</text>
 <text x="289" y="214" font-size="12" fill="#bfd1e4" text-anchor="middle" font-weight="400">Nov</text>
-<rect x="332" y="185" width="34" height="9" rx="3" fill="#ffb47d"/>
-<text x="349" y="179" font-size="12" fill="#f5f9ff" text-anchor="middle" font-weight="600">9</text>
+<rect x="326" y="190" width="20" height="5" rx="3" fill="#77ecdc"/>
+<text x="336" y="184" font-size="11" fill="#77ecdc" text-anchor="middle" font-weight="600">74</text>
+<rect x="352" y="194" width="20" height="1" rx="3" fill="#ffb47d"/>
+<text x="362" y="188" font-size="11" fill="#ffb47d" text-anchor="middle" font-weight="600">9</text>
 <text x="349" y="214" font-size="12" fill="#bfd1e4" text-anchor="middle" font-weight="400">Dec</text>
 </svg>
