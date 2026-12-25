@@ -8,23 +8,30 @@ const api = (...args) => JSON.parse(execFileSync('gh', ['api', ...args], {
   encoding: 'utf8', maxBuffer: 16 * 1024 * 1024
 }))
 
-function pullRequests(filter = '') {
-  const query = encodeURIComponent(`author:${user} is:public is:pr ${filter}`.trim())
-  const result = api(`search/issues?q=${query}&per_page=1`)
-  if (result.incomplete_results || !Number.isInteger(result.total_count)) throw Error('Incomplete PR count')
+function countPublic(endpoint, filter = '') {
+  const query = encodeURIComponent(`author:${user} is:public ${filter}`.trim())
+  const result = api(`search/${endpoint}?q=${query}&per_page=1`)
+  if (result.incomplete_results || !Number.isInteger(result.total_count)) throw Error(`Incomplete ${endpoint} count`)
   return result.total_count
 }
 
 const repos = api(`users/${user}/repos?per_page=100&type=owner`, '--paginate', '--slurp')
   .flat().filter(repo => !repo.fork && !repo.private)
-const opened = pullRequests()
-const merged = pullRequests('is:merged')
+// GitHub indexes commits on the default branch of each public repository.
+const commits = countPublic('commits')
+const opened = countPublic('issues', 'is:pr')
+const merged = countPublic('issues', 'is:pr is:merged')
 const months = Array.from({length: 6}, (_, i) => {
   const year = now.getUTCFullYear(), month = now.getUTCMonth() + i - 5
   const start = new Date(Date.UTC(year, month, 1))
   const end = new Date(Date.UTC(year, month + 1, 0))
   const iso = date => date.toISOString().slice(0, 10)
-  return [start.toLocaleString('en', {month:'short', timeZone:'UTC'}), pullRequests(`created:${iso(start)}..${iso(end)}`)]
+  const range = `${iso(start)}..${iso(end)}`
+  return {
+    label: start.toLocaleString('en', {month:'short', timeZone:'UTC'}),
+    commits: countPublic('commits', `author-date:${range}`),
+    prs: countPublic('issues', `is:pr created:${range}`)
+  }
 })
 
 const counts = new Map()
@@ -33,7 +40,7 @@ for (const {language, name} of repos) {
 }
 const languages = [...counts].sort(([a,x],[b,y]) => y - x || a.localeCompare(b, 'en'))
 const total = languages.reduce((sum, [, n]) => sum + n, 0)
-if (!total || !opened || merged > opened) throw Error('Missing or inconsistent GitHub data')
+if (!total || !commits || !opened || merged > opened) throw Error('Missing or inconsistent GitHub data')
 if (languages.length > 6) languages.push(['Other', languages.splice(5).reduce((sum, [, n]) => sum + n, 0)])
 
 const white = '#f5f9ff', muted = '#bfd1e4', mint = '#77ecdc', orange = '#ffb47d'
@@ -55,15 +62,25 @@ ${body.join('\n')}
 }
 
 const stats = []
-for (const [x, value, label] of [[22,repos.length,'Public repos'],[148,opened,'PRs opened'],[274,merged,'PRs merged']]) {
-  stats.push(text(x,72,value,26,mint,'start',700), text(x,91,label))
+for (const [x, value, label] of [
+  [22, repos.length, 'Public repos'], [110, commits, 'Public commits'],
+  [214, opened, 'PRs opened'], [302, merged, 'PRs merged']
+]) {
+  stats.push(text(x,69,value.toLocaleString('en-US'),24,mint,'start',700), text(x,87,label,12))
 }
-stats.push('<path d="M22 106H378" stroke="#33516b"/>', text(22,127,'Pull requests opened per month',13,white))
-const peak = Math.max(1,...months.map(([,n])=>n))
-months.forEach(([month,n],i) => {
-  const x = 49 + i*60, height = n ? Math.max(3, Math.round(47*n/peak)) : 0
-  stats.push(`<rect x="${x-17}" y="${194-height}" width="34" height="${height}" rx="3" fill="${i===5?orange:mint}"/>`,
-    text(x,188-height,n,12,white,'middle',600), text(x,214,month,12,muted,'middle'))
+stats.push('<path d="M22 100H378" stroke="#33516b"/>', text(22,121,'Monthly activity',13,white,'start',600))
+for (const [x, label, color] of [[200,'Commits',mint], [287,'PRs opened',orange]]) {
+  stats.push(`<circle cx="${x}" cy="116.5" r="4" fill="${color}"/>`, text(x+10,121,label,12,white))
+}
+const peak = Math.max(1, ...months.flatMap(m => [m.commits, m.prs]))
+months.forEach(({label, commits, prs}, i) => {
+  const center = 49 + i*60
+  for (const [x, n, color] of [[center-13, commits, mint], [center+13, prs, orange]]) {
+    const height = n ? Math.max(1, Math.round(52*n/peak)) : 0
+    stats.push(`<rect x="${x-10}" y="${195-height}" width="20" height="${height}" rx="3" fill="${color}"/>`,
+      text(x,189-height,n,11,color,'middle',600))
+  }
+  stats.push(text(center,214,label,12,muted,'middle'))
 })
 card('stats', 'GitHub Stats', stats)
 

@@ -69,6 +69,6 @@
 ## GitHub Statistics
 
 <p>
-  <img src="./assets/stats.svg" width="400" alt="Public GitHub repositories, pull requests and monthly activity">
+  <img src="./assets/stats.svg" width="400" alt="Public repositories, commits and pull requests, with six months of activity">
   <img src="./assets/languages.svg" width="400" alt="Top languages by number of public repositories">
 </p>
