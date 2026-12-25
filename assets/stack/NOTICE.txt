@@ -5,7 +5,8 @@ Each SVG wraps a technology mark with a background and a caption.
 The names and trademarks belong to their respective owners.
 
 Devicon • C#, .NET Core, Entity Framework Core, React, TypeScript, Vite,
-PostgreSQL, Redis, Docker and GitHub Actions
+PostgreSQL, Redis, Docker, GitHub Actions, Java, Spring, JavaScript,
+Tailwind CSS, SQL Server, MySQL, AWS, Git, Postman, Swagger and Figma
 https://github.com/devicons/devicon/tree/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons
 
 The MIT License (MIT)
@@ -29,8 +30,8 @@ COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
 IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-SVGL • React Query (TanStack Query)
-https://github.com/pheralb/svgl/blob/69f2cee92685f6e933ac7b1d9c9ba81c56568ca2/static/library/reactquery.svg
+SVGL • React Query (TanStack Query), Linux and Nginx
+https://github.com/pheralb/svgl/tree/69f2cee92685f6e933ac7b1d9c9ba81c56568ca2/static/library
 
 MIT License
 
