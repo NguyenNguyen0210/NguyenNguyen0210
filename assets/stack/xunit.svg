@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 116 86" width="116" height="86" role="img" aria-label="xUnit">
+  <title>xUnit</title>
+  <style>
+    .base { fill: #fff }
+    text { fill: #182e48 }
+    @media (prefers-color-scheme: dark) {
+      .base { fill: #182334 }
+      text { fill: #f0f6fc }
+    }
+  </style>
+  <rect class="base" x=".5" y=".5" width="115" height="85" rx="13"/>
+  <rect x=".5" y=".5" width="115" height="85" rx="13" fill="#dd416b" fill-opacity=".065" stroke="#dd416b" stroke-opacity=".26"/>
+  <svg x="41" y="15" width="34" height="34" viewBox="0 0 315.935 315.935"><g fill="#d23b60"><path d="m0 0l-78.72 78.72 78.55 78.55-29.06 29.06-78.55-78.55-78.72 78.71-29.06-29.06 78.72-78.71-78.55-78.55 29.06-29.06 78.55 78.55 78.72-78.71 29.06 29.06" fill="#fff" transform="matrix(1.25 0 0-1.25 292.69 256.36)"/><path d="m0 0l-7.07-7.07-84.73 84.73-84.73-84.73-7.07 7.07 84.73 84.73-84.73 84.73 7.07 7.07 84.73-84.73 84.73 84.73 7.07-7.07-84.73-84.73 84.73-84.73m34.571 161.95l-49.16 49.16-77.22-77.22-77.22 77.22-49.16-49.16 77.22-77.22-77.22-77.22 49.16-49.16 77.22 77.22 77.22-77.22 49.16 49.16-77.22 77.22 77.22 77.22z" transform="matrix(1.25 0 0-1.25 272.72 263.88)"/></g></svg>
+  <text x="58" y="73" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="12.5">xUnit</text>
+</svg>

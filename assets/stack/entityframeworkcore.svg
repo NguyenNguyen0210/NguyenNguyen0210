@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 116 86" width="116" height="86" role="img" aria-label="EF Core">
+  <title>EF Core</title>
+  <style>
+    .base { fill: #fff }
+    text { fill: #182e48 }
+    @media (prefers-color-scheme: dark) {
+      .base { fill: #182334 }
+      text { fill: #f0f6fc }
+    }
+  </style>
+  <rect class="base" x=".5" y=".5" width="115" height="85" rx="13"/>
+  <rect x=".5" y=".5" width="115" height="85" rx="13" fill="#512bd4" fill-opacity=".065" stroke="#512bd4" stroke-opacity=".26"/>
+  <svg x="39" y="13" width="38" height="38" viewBox="0 0 128 128"><path fill="#512bd4" d="M0 0h128v128H0z"/><path fill="#fff" d="M73.022 80.632h-5.415V47.368H86.4v4.596H73.022V62.34h12.514v4.574H73.022v13.72zm-12.582 0H41.601V47.368h18.84v4.596H47.06v9.033h12.537v4.573H47.062v10.443H60.44v4.62z"/></svg>
+  <text x="58" y="73" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="12.5">EF Core</text>
+</svg>
